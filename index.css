@@ -1,0 +1,435 @@
+ :root {
+            --primary-blue: #0d6efd;
+            --dark-blue: #0a46a3;
+            --light-bg: #f8f9fa;
+            --text-dark: #212529;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar */
+        .navbar-brand { 
+            font-weight: 800; 
+            font-size: 1.5rem; 
+            color: var(--primary-blue) !important;
+         }
+        .nav-link { 
+            font-weight: 600; 
+            margin: 0 10px; 
+            transition: 0.3s; 
+        }
+        .nav-link:hover { 
+            color: var(--primary-blue) !important; 
+            transform: translateY(-2px); 
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #ffffff 0%, #e9f2ff 100%);
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+        }
+        .hero-title { 
+            font-size: 3.5rem; 
+            font-weight: 800; 
+            line-height: 1.2; 
+        }
+        .hero-img { 
+            border-radius: 20px; 
+            box-shadow: 0 20px- 40px rgba(0,0,0,0.1); 
+        }
+
+        /* Buttons */
+        .btn-primary-custom {
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            border: none;
+            transition: 0.3s;
+        }
+        .btn-primary-custom:hover { 
+            background-color: var(--dark-blue); 
+            transform: scale(1.05); 
+        }
+
+        /* Content Sections */
+        .section-padding { 
+            padding: 80px 0;
+         }
+        .section-img { 
+            border-radius: 15px; 
+            width: 100%; 
+            height: auto; 
+            transition: 0.5s; 
+        }
+        .section-img:hover { 
+            transform: scale(1.02);
+         }
+        /* Partner Section Styles */
+.partner-card {
+    display: block;
+    text-decoration: none;
+    padding: 20px;
+    border-radius: 12px;
+    transition: all 0.4s ease;
+    background: #fff;
+}
+
+.partner-logo {
+    max-height: 60px; /* Fixed height for consistency */
+    width: auto;
+    margin-bottom: 15px;
+    filter: grayscale(100%); /* Elegant grayscale by default */
+    opacity: 0.7;
+    transition: all 0.4s ease;
+}
+
+.partner-name {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #666;
+    margin-bottom: 0;
+    transition: color 0.4s ease;
+}
+
+/* Hover Effects */
+.partner-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.partner-card:hover .partner-logo {
+    filter: grayscale(0%); /* Full color on hover */
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.partner-card:hover .partner-name {
+    color: var(--primary-blue);
+}
+/* Timeline Container */
+.timeline-container {
+    position: relative;
+    padding: 40px 0;
+}
+
+/* Base Box Style */
+.step-box {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 25px;
+    border-radius: 100px; /* Fully rounded capsule look */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    border: 1px solid #eee;
+    transition: all 0.3s ease;
+    width: 100%;
+    max-width: 550px;
+    position: relative;
+    z-index: 2;
+}
+
+.step-box:hover {
+    transform: scale(1.03);
+    box-shadow: 0 15px 40px rgba(13, 110, 253, 0.15);
+}
+
+/* Icon Styles */
+.step-icon {
+    width: 80px;
+    height: 80px;
+    background: #fff;
+    border: 5px solid #0d6efd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: #0d6efd;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+}
+
+.step-content {
+    padding: 0 25px;
+}
+
+/* Right-side Map & Address Styling */
+    .map-address-col {
+        display: flex;
+        align-items: center; /* Aligns map and text vertically center */
+        gap: 12px;
+        padding-left: 20px; /* Separates it from the social icons */
+    }
+
+    .footer-map-box {
+        width: 80px;
+        height: 65px;
+        border-radius: 6px;
+        overflow: hidden;
+        border: 1px solid #444;
+        flex-shrink: 0;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        cursor: pointer;
+    }
+
+    .footer-map-box:hover {
+        transform: scale(1.05);
+        box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+        border-color: #007bff;
+    }
+
+    .footer-address-text {
+        font-size: 11px;
+        line-height: 1.4;
+        color: #adb5bd;
+        margin: 0;
+        text-align: left;
+    }
+    .footer-map-box {
+    width: 120px;
+    height: 90px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* .map-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+} */
+ .footer-map-box {
+    width: 120px;
+    height: 90px;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;   /* IMPORTANT */
+}
+
+.map-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 120px;        /* fixed size same as map */
+    height: 90px;        /* fixed size same as map */
+    z-index: 2;
+}
+
+
+
+    /* Mobile handling: Stacks on mobile, stays side-by-side on Desktop */
+    @media (max-width: 768px) {
+        .map-address-col {
+            padding-left: 0;
+            justify-content: center;
+            margin-top: 20px;
+        }
+    }
+
+/* The Curved Connector Path (Desktop only) */
+@media (min-width: 768px) {
+    .timeline-container::before {
+        content: "";
+        position: absolute;
+        top: 60px;
+        left: 50%;
+        width: 2px;
+        height: 85%;
+        border-left: 4px dashed #0d6efd; /* Fallback line */
+        z-index: 1;
+        opacity: 0.2;
+        display: none; /* We use the specific curves below */
+    }
+
+    /* Individual Curves mimicking the image */
+    .timeline-row { position: relative; }
+
+    /* Right-side curve connector */
+    .left-step::after {
+        content: "";
+        position: absolute;
+        right: -100px;
+        top: 50%;
+        width: 150px;
+        height: 200px;
+        border: 4px solid #0d6efd;
+        border-left: none;
+        border-bottom: none;
+        border-radius: 0 100px 0 0;
+        z-index: 1;
+        opacity: 0.3;
+    }
+
+    /* Left-side curve connector */
+    .right-step::after {
+        content: "";
+        position: absolute;
+        left: -100px;
+        top: 50%;
+        width: 150px;
+        height: 200px;
+        border: 4px solid #0d6efd;
+        border-right: none;
+        border-bottom: none;
+        border-radius: 100px 0 0 0;
+        z-index: 1;
+        opacity: 0.3;
+    }
+    
+    /* Remove curve from last step */
+    .timeline-row:last-child .step-box::after { display: none; }
+}
+
+/* Mobile Adjustments */
+@media (max-width: 767px) {
+    .step-box {
+        flex-direction: column;
+        border-radius: 20px;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    .step-icon { margin-bottom: 20px; }
+    .step-content { text-align: center !important; }
+    .step-content ul li i { display: none; } /* Clean up list for mobile */
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .partner-logo { max-height: 45px; }
+    .partner-name { font-size: 0.75rem; }
+}
+        
+        /* Footer */
+        footer { 
+            background: #111; 
+            color: #ccc; 
+            padding: 60px 0 20px; 
+        }
+        footer h5 { 
+            color: white; 
+            font-weight: 700; 
+            margin-bottom: 20px; 
+        }
+        footer a { 
+            color: #ccc; 
+            text-decoration: none; 
+            transition: 0.3s; 
+        }
+        footer a:hover { 
+            color: var(--primary-blue); 
+        }
+        .social-icons i { 
+            font-size: 1.5rem; 
+            margin-right: 15px; 
+            cursor: pointer;
+             transition: 0.3s; 
+            }
+        .social-icons i:hover { 
+            color: var(--primary-blue); 
+        }
+        /* Popup Overlay */
+    #popup-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.7);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 9999; /* Higher than navbar */
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.4s ease-in-out;
+    }
+
+    #popup-overlay.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    /* Popup Card */
+    .discount-card {
+        background: #fff;
+        width: 90%;
+        max-width: 450px;
+        padding: 40px 30px;
+        border-radius: 20px;
+        position: relative;
+        text-align: center;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        transform: scale(0.7);
+        transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        border-top: 8px solid #007bff; /* Branding Blue */
+    }
+
+    #popup-overlay.active .discount-card {
+        transform: scale(1);
+    }
+
+    /* Close Button */
+    .close-popup {
+        position: absolute;
+        top: 15px;
+        right: 20px;
+        font-size: 28px;
+        color: #888;
+        cursor: pointer;
+        transition: color 0.3s ease;
+        line-height: 1;
+    }
+
+    .close-popup:hover {
+        color: #007bff;
+    }
+
+    /* Card Content */
+    .discount-card h5 {
+        color: #007bff;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        font-size: 0.9rem;
+        margin-bottom: 15px;
+    }
+
+    .discount-card h2 {
+        color: #222;
+        font-weight: 800;
+        line-height: 1.3;
+        margin-bottom: 25px;
+    }
+
+    .popup-btn {
+        background: #007bff;
+        color: white;
+        border: none;
+        padding: 12px 30px;
+        border-radius: 50px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: background 0.3s ease;
+        display: inline-block;
+    }
+
+    .popup-btn:hover {
+        background: #0056b3;
+        color: white;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 576px) {
+        .discount-card { padding: 30px 20px; }
+        .discount-card h2 { font-size: 1.5rem; }
+    }
